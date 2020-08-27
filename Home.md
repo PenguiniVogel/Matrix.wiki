@@ -8,4 +8,4 @@ Welcome to the Matrix wiki!
 
 > If you're looking to create custom FX, read more here
 
-Creating Custom FX
+[Creating Custom FX](https://github.com/FelixVogel/Matrix/wiki/Creating-Custom-FX)
