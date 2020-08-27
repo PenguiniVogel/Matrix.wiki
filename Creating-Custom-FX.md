@@ -1,3 +1,7 @@
+**If you haven't already, I would suggest you reading [Embedding Matrix](https://github.com/FelixVogel/Matrix/wiki/Embedding-Matrix) first in order to get to know the base!**
+
+---
+
 Creating Custom FX is pretty easy `(if you have used TypeScript before and you know how to use the HTML canvas)` <br />
 <br />
 TypeScript: <br />
