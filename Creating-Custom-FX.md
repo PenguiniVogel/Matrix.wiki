@@ -2,7 +2,7 @@
 
 ---
 
-Creating Custom FX is pretty easy `(if you have used TypeScript before and you know how to use the HTML canvas)` <br />
+Creating Custom FX is pretty straightforward `(if you have used TypeScript before and you know how to use the HTML canvas)` <br />
 <br />
 TypeScript: <br />
 
