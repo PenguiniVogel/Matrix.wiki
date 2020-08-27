@@ -1,0 +1,11 @@
+Welcome to the Matrix wiki!
+
+> If you're looking to embed a Matrix into your website, read more here 
+
+Embedding Matrix
+
+<br />
+
+> If you're looking to create custom FX, read more here
+
+Creating Custom FX
