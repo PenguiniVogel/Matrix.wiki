@@ -2,7 +2,7 @@ Welcome to the Matrix wiki!
 
 > If you're looking to embed a Matrix into your website, read more here 
 
-Embedding Matrix
+[Embedding Matrix](https://github.com/FelixVogel/Matrix/wiki/Embedding-Matrix)
 
 <br />
 
