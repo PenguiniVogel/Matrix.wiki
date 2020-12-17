@@ -23,9 +23,13 @@ class MyCustomFX extends MatrixFX.FX {
     mona_lisa.src = '../..';
   }
 
-  public render(interval: number, width: number, height: number) {
-    // You can render anything here to the canvas, it will later get composited into the actual matrix canvas.
+  public resize(width: number, height: number) {
+    // This gets called when the matrix container is resized
     this.ctx.drawImage(this.mona_lisa, 0, 0, width, height);
+  }
+
+  public draw() {
+    // This gets called every FX update
   }
 
 }
