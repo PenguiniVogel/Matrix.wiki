@@ -66,3 +66,5 @@ Matrix.Settings.setColor('#9e34eb');
 
 Matrix.start();
 ```
+
+You can view all settings [here](https://github.com/FelixVogel/Matrix/wiki/Matrix-Settings)
