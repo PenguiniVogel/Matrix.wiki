@@ -10,7 +10,7 @@ After you have done that, you can include the JavaScript file `matrix.min.js` in
     <script src="matrix.min.js"></script>
   </head>
   <body>
-    <canvas id="my-canvas"></canvas>
+    <div id="my_canvas_container"></div>
     <!-- or here -->
     <script src="matrix.min.js"></script>
   </body>
@@ -45,24 +45,24 @@ Remeber: The Matrix **HAS** to be started **AFTER** you added the core and all y
 <!-- Start Matrix -->
 <script>
   // Create a Matrix with default options
-  Matrix.create('#my-canvas');
+  Matrix.create('#my_canvas_container');
 
   Matrix.start();
 </script>
 ```
 <br />
 
-You can make a TypeScript starting script in order to utilize the typing it provides, especially for the options.
+You can make a TypeScript starting script in order to utilize the typing it provides, especially for the settings.
 
 ```TypeScript
 ///<reference path="matrix.d.ts"/>
 
-Matrix.create('#my-canvas', {
-  color: '#44ee00',
-  speed: 16,
-  useFX: true,
-  fx: new MyCustomFX.FX()
+Matrix.create('#my_canvas_container', {
+  width: '100px',
+  height: '100px'
 });
+
+Matrix.Settings.setColor('#9e34eb');
 
 Matrix.start();
 ```
